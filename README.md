@@ -42,8 +42,6 @@ Test Results: 17/17 Passed
 
 ## Part C - DVWA Penetration Testing
 
-## Part C - DVWA Penetration Testing
-
 **Security Level:** High  
 **Module:** SQL Injection  
 **Environment:** Localhost (XAMPP)
