@@ -42,7 +42,44 @@ Test Results: 17/17 Passed
 
 ## Part C - DVWA Penetration Testing
 
-Status: In Progress
+## Part C - DVWA Penetration Testing
+
+**Security Level:** High  
+**Module:** SQL Injection  
+**Environment:** Localhost (XAMPP)
+
+### Tools Used
+- DVWA (Damn Vulnerable Web Application)
+- XAMPP
+- Apache and MariaDB 10.11.16
+- phpMyAdmin
+- Google Chrome
+
+### Testing Activities
+- **Stage 1:** Access Mapping and PHP Source Code Analysis
+- **Stage 2:** SQL Injection Vulnerability Confirmation
+- **Stage 3:** SQL Query Column Count Identification
+- **Stage 4:** Database Backend Identification
+- **Stage 5:** Database Schema Enumeration using information_schema
+- **Stage 6:** Blind Boolean-Based SQL Injection Demonstration
+- **Stage 7:** UNION-Based SQL Injection Testing
+- **Stage 8:** Password Hash Security Analysis
+
+### Verified Findings
+- DBMS: MariaDB 10.11.16
+- Database Name: dvwa
+- SQL Query Columns: 2
+- Database Tables Identified: 4
+- Users Table Columns Identified: 10
+- Boolean True/False Testing: Successful
+- UNION-Based SQL Injection Demonstration: Successful
+
+### Documentation
+The `Part-C-DVWA` folder contains the lab report with SQL queries, testing screenshots, observations, and theoretical answers.
+
+**Report:** [Part C - DVWA Lab Report](Part-C-DVWA/PARTC-DVWA.docx)
+
+**Note:** Full credential extraction and password-cracking results should be marked complete only after they have been performed and documented in the local lab.
 
 ## Overall Automated Test Results
 
